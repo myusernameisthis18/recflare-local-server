@@ -13,6 +13,17 @@ each as an independent Node.js Worker on their own subdomains, just how RecNet w
 > experimentation. It is not affiliated with, endorsed by, or connected to Rec
 > Room Inc. "Rec Room" is a trademark of its respective owner.
 
+## How to start the Server Locally
+1. Download the full source
+2. Extract it to your userhome (/home/<your-username>/recflare-local)
+3. Open Terminal in that folder (where the Server is in)
+4. Type this command: bash startlocal.sh , then type your password
+5. It will ask for things like Photon App Ids, and an DuckDNS Token and hostname (they`re optional)
+6. If you typed your ids, it will start checking if ollama is installed, if not, it will install it, for Roomie AI (Chat Only)
+7. When thats done, it will start your server on localhost:8787
+8. Youre Done :)
+Please Support it by helping me fix bugs / make the .sh better
+
 ## Why?
 
 There are already so many multiplayer clones, why?
